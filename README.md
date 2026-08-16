@@ -43,6 +43,6 @@ This project was developed to explore text classification and demonstrate how ma
 
 ## Author
 
-**Esa Akbar**
+**Esa Akbar Febrian**
 
 Informatics Engineering Student & Web Developer
